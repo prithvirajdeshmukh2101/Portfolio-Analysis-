@@ -11,11 +11,11 @@ Would that "optimised" mix actually have beaten just buying the index?
 
 What it does
 
-Data — Pulls 5 years of auto-adjusted daily prices for the five tickers (plus the STW ETF as an ASX 200 benchmark) from Yahoo Finance via yfinance, then checks for gaps.
-Price history — Plots raw closing prices, growth of $100 normalised to a common start, and a moving-average view (50/200-day).
-Risk & return — Computes daily returns, a correlation heatmap, and annualised return, volatility and Sharpe ratio for each stock.
-Optimisation — Runs a Monte Carlo simulation of 25,000 random portfolio weightings, scoring each on return, volatility and Sharpe, and identifies the max-Sharpe and minimum-volatility portfolios along the efficient frontier.
-Backtest — Compares the optimised mix against an equal-weight portfolio and the ASX 200.
+Data-Pulls 5 years of auto-adjusted daily prices for the five tickers (plus the STW ETF as an ASX 200 benchmark) from Yahoo Finance via yfinance, then checks for gaps.
+Price history- Plots raw closing prices, growth of $100 normalised to a common start, and a moving-average view (50/200-day).
+Risk & return- Computes daily returns, a correlation heatmap, and annualised return, volatility and Sharpe ratio for each stock.
+Optimisation- Runs a Monte Carlo simulation of 25,000 random portfolio weightings, scoring each on return, volatility and Sharpe, and identifies the max-Sharpe and minimum-volatility portfolios along the efficient frontier.
+Backtest- Compares the optimised mix against an equal-weight portfolio and the ASX 200.
 Decision & outlook — Scores each stock KEEP/DROP, runs a $10,000 real-money scenario, and sketches bear/base/bull 1-year price targets.
 
 Key findings
@@ -27,7 +27,7 @@ In the backtest the optimised portfolio grew $1 → ~$2.02, versus ~$1.40 equal-
 Caveat
 The optimiser chose its weights after seeing the entire 5-year period, so beating the index here is partly hindsight (look-ahead bias). A fairer test would fit the weights on an earlier window and validate them on later, unseen data — the planned next step.
 Tech stack
-Python · pandas · numpy · matplotlib · seaborn · yfinance
+Python * pandas * numpy * matplotlib * seaborn * yfinance
 Running it
 bashpip install yfinance pandas numpy matplotlib seaborn
 jupyter notebook ASX_Portfolio_Analysis.ipynb
